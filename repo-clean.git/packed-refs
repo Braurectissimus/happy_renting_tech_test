@@ -1,0 +1,11 @@
+# pack-refs with: peeled fully-peeled sorted 
+3d647a12f05fa4ebe907fb09fcacef207fc056ac refs/heads/dependabot/bundler/kamal-2.9.0
+9bbe8145244bf7c5ea50e948f31fa8cecb488e0e refs/heads/dependabot/github_actions/actions/checkout-6
+06130a83763d727e823927874fd702525dccf20c refs/heads/dependabot/github_actions/actions/upload-artifact-5
+33de103243bede8d20407c98140a53be59f94a2d refs/heads/main
+9bbe8145244bf7c5ea50e948f31fa8cecb488e0e refs/pull/1/head
+602b014dc55d08f3422e50b1a66f7109b55455fc refs/pull/1/merge
+06130a83763d727e823927874fd702525dccf20c refs/pull/2/head
+eb22a5a6291d7092fdd3d40154c9d9a2af60eb2e refs/pull/2/merge
+3d647a12f05fa4ebe907fb09fcacef207fc056ac refs/pull/3/head
+d84601d2d80b424c7dff727f70f08990c71ac57d refs/pull/3/merge
